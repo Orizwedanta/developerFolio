@@ -337,11 +337,33 @@ const bigProjects = {
     {
       image: require("./assets/images/leadluxury.png"),
       projectName: "LEAD Luxury Management",
-      projectDesc: "Property Management projects continous developed by using Channel Manager, Booking Engine and integrating OTA's",
+      projectDesc: "A list of an active properties continously developed under Channel Manager, Booking Engine and integrating OTA's",
       footerLink: [
         {
           name: "Visit Website",
           url: "http://lead-luxury.com/"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/voyageplus.jpeg"), // Ganti dengan nama file gambar ke-7
+      projectName: "Voyage+",
+      projectDesc: "A real-time online platform equipped to manage every yacht in your fleet independently.",
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "http://voyage-plus.com/"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/aetheriaos.jpeg"), // Ganti dengan nama file gambar ke-7
+      projectName: "Aetheria OS",
+      projectDesc: "Deskripsi singkat tentang project ke-7 kamu di sini.",
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "http://aetheriaos.com/"
         }
       ]
     },
@@ -440,7 +462,7 @@ const twitterDetails = {
   display: false 
 };
 
-const isHireable = false; 
+const isHireable = true; 
 
 export {
   illustration,
