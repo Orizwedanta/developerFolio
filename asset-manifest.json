@@ -1,13 +1,15 @@
 {
   "files": {
     "main.css": "/developerFolio/static/css/main.48a83147.css",
-    "main.js": "/developerFolio/static/js/main.8bac8c07.js",
+    "main.js": "/developerFolio/static/js/main.ef2b6683.js",
     "static/css/64.bba8fa55.chunk.css": "/developerFolio/static/css/64.bba8fa55.chunk.css",
     "static/js/64.56dc6704.chunk.js": "/developerFolio/static/js/64.56dc6704.chunk.js",
     "static/css/769.b3cbb36b.chunk.css": "/developerFolio/static/css/769.b3cbb36b.chunk.css",
     "static/js/769.ad044195.chunk.js": "/developerFolio/static/js/769.ad044195.chunk.js",
     "static/media/orizwedanta.png": "/developerFolio/static/media/orizwedanta.6d4998cffd953a0e48ce.png",
     "static/media/Montserrat-Regular.ttf": "/developerFolio/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
+    "static/media/voyageplus.jpeg": "/developerFolio/static/media/voyageplus.7b567f849448ae6423a9.jpeg",
+    "static/media/aetheriaos.jpeg": "/developerFolio/static/media/aetheriaos.8b4e5cb85e54c7843b8b.jpeg",
     "static/media/Agustina.woff": "/developerFolio/static/media/Agustina.eb0c59dda4cc308cba96.woff",
     "static/media/venomnetwork.png": "/developerFolio/static/media/venomnetwork.864ea9887f797f048ba7.png",
     "static/media/manOnTable.svg": "/developerFolio/static/media/manOnTable.8f117eb207e57ed8f89d67d595aceb45.svg",
@@ -23,7 +25,7 @@
     "index.html": "/developerFolio/index.html",
     "static/media/talksCardBack.svg": "/developerFolio/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "main.48a83147.css.map": "/developerFolio/static/css/main.48a83147.css.map",
-    "main.8bac8c07.js.map": "/developerFolio/static/js/main.8bac8c07.js.map",
+    "main.ef2b6683.js.map": "/developerFolio/static/js/main.ef2b6683.js.map",
     "64.bba8fa55.chunk.css.map": "/developerFolio/static/css/64.bba8fa55.chunk.css.map",
     "64.56dc6704.chunk.js.map": "/developerFolio/static/js/64.56dc6704.chunk.js.map",
     "769.b3cbb36b.chunk.css.map": "/developerFolio/static/css/769.b3cbb36b.chunk.css.map",
@@ -31,6 +33,6 @@
   },
   "entrypoints": [
     "static/css/main.48a83147.css",
-    "static/js/main.8bac8c07.js"
+    "static/js/main.ef2b6683.js"
   ]
 }
