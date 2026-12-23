@@ -359,7 +359,7 @@ const bigProjects = {
     {
       image: require("./assets/images/aetheriaos.jpeg"), // Ganti dengan nama file gambar ke-7
       projectName: "Aetheria OS",
-      projectDesc: "Deskripsi singkat tentang project ke-7 kamu di sini.",
+      projectDesc: "All in one Property Management System and Channel Manager online tools to manage property end-to-end.",
       footerLink: [
         {
           name: "Visit Website",
